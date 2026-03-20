@@ -1,0 +1,7 @@
+yfinance
+pandas
+requests
+fastapi
+uvicorn
+gspread
+oauth2client

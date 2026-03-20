@@ -1,0 +1,1 @@
+# logika RSI i sygnałów
